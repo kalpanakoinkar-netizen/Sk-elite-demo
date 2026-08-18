@@ -1,0 +1,62 @@
+[
+  {
+    "college": "College of Engineering Pune",
+    "branch": "Computer Engineering",
+    "city": "Pune",
+    "cutoff": 99.45
+  },
+  {
+    "college": "VJTI Mumbai",
+    "branch": "Computer Engineering",
+    "city": "Mumbai",
+    "cutoff": 98.85
+  },
+  {
+    "college": "PICT Pune",
+    "branch": "Computer Engineering",
+    "city": "Pune",
+    "cutoff": 98.5
+  },
+  {
+    "college": "SPIT Mumbai",
+    "branch": "Computer Engineering",
+    "city": "Mumbai",
+    "cutoff": 97.95
+  },
+  {
+    "college": "ICT Mumbai",
+    "branch": "Computer Engineering",
+    "city": "Mumbai",
+    "cutoff": 97.6
+  },
+  {
+    "college": "VIT Pune",
+    "branch": "Computer Science and Engineering",
+    "city": "Pune",
+    "cutoff": 98.2
+  },
+  {
+    "college": "VIT Pune",
+    "branch": "Information Technology",
+    "city": "Pune",
+    "cutoff": 97.8
+  },
+  {
+    "college": "Walchand College of Engineering, Sangli",
+    "branch": "Computer Science and Engineering",
+    "city": "Sangli",
+    "cutoff": 99.41
+  },
+  {
+    "college": "DY Patil College of Engineering, Akurdi",
+    "branch": "Computer Engineering",
+    "city": "Pune",
+    "cutoff": 94.2
+  },
+  {
+    "college": "Sinhgad College of Engineering",
+    "branch": "Mechanical Engineering",
+    "city": "Pune",
+    "cutoff": 72.5
+  }
+]
